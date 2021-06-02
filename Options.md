@@ -1,5 +1,3 @@
-## Options
-
 - `$background-color: <color> || <color-light>,<color-dark>`
 Sets the color used for the page background. Can be a comma-separate set of two values, where the first value be used for the light theme and the second value for the dark theme. If a single value is supplied, it will be used on both themes.
 
