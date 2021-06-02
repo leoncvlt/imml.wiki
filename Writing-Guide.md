@@ -34,3 +34,5 @@ Options are written in the `$[option] : [value]` format, or can precede indented
 ```
 
 When an `$option` is added before the home page / at indentation zero, its effect will be applied to the whole website. Otherwise, it's applied to the parent page. Note that some options are only valid in a context or the other.
+
+For a full list of options and their effects, check the [options](https://github.com/leoncvlt/imml/wiki/Options) page.
